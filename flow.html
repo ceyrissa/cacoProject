@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Flowchart AI DPRD Jabar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 30px;
+    }
+    .flowchart {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+    }
+    .column {
+      flex: 1;
+      background: white;
+      border: 2px solid #0077cc;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .column h3 {
+      text-align: center;
+      color: #0077cc;
+    }
+    .column ul {
+      padding-left: 20px;
+    }
+    .arrow {
+      text-align: center;
+      font-size: 32px;
+      color: #555;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .flowchart {
+        flex-direction: column;
+        align-items: center;
+      }
+      .arrow {
+        transform: rotate(90deg);
+        margin: 20px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Flowchart Sistem AI untuk DPRD Jabar</h2>
+
+  <div class="flowchart">
+    <div class="column">
+      <h3>Input</h3>
+      <ul>
+        <li>Pertanyaan dari anggota DPRD</li>
+        <li>Aspirasi masyarakat</li>
+        <li>Dokumen perda, notulen, naskah akademik</li>
+      </ul>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div class="column">
+      <h3>Proses (AI Engine)</h3>
+      <ul>
+        <li>Natural Language Processing (NLP)</li>
+        <li>Machine Learning</li>
+        <li>Ringkasan otomatis</li>
+        <li>Klasifikasi & pemetaan referensi</li>
+      </ul>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div class="column">
+      <h3>Output</h3>
+      <ul>
+        <li>Jawaban cepat via chatbot</li>
+        <li>Ringkasan siap baca</li>
+        <li>Rekomendasi legislasi</li>
+        <li>Peringatan perda tumpang tindih</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>

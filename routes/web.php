@@ -13,7 +13,7 @@ Route::post('/kelas', [KelasController::class, 'store']);
 Route::get('/kelas/{id}/edit', [KelasController::class, 'edit']);
 Route::patch('/kelas/{id}', [KelasController::class, 'update']);
 Route::delete('/kelas/{id}', [KelasController::class, 'destroy']); 
-Route::get('/rapot', [App\Http\Controllers\RapotController::class, 'index']);
+Route::get('/rapot', [RapotController::class, 'index']);
 
 
 
